@@ -2,7 +2,7 @@
 
 > The ingestion + feature pipeline that feeds ML-driven error prediction and root-cause analysis · **2018** · Python data engineering for ML
 
-**Role at the time:** Data Engineer → Senior Data Engineer · *(2018 — data engineering for an ML platform)*
+**Role at the time:** Research Analyst · Franklin Templeton · *(2018 — data engineering for ML)*
 **Type:** Portfolio case study — architecture & approach are representative; production code is proprietary.
 
 ---
@@ -56,7 +56,7 @@ flowchart LR
 
 ## Where this sits in my journey
 
-Part of my journey toward **Data & AI Platform Engineer** — the **2018** stage, when I was moving from **Data Engineer to Senior Data Engineer** and my pipelines began explicitly serving ML engineers.
+Part of my journey toward **Staff Data Engineer**: the **2018 data engineering for ML** stage, as a **Research Analyst** at Franklin Templeton, when my pipelines began serving ML engineers.
 
 ⏮ prev: [market-performance-analytics-python-ml](https://github.com/kamalakarpeta/market-performance-analytics-python-ml) · ⏭ next: [yield-curve-outlier-detection-aws-streamlit](https://github.com/kamalakarpeta/yield-curve-outlier-detection-aws-streamlit)
 Full journey: https://kamalakarpeta.github.io
